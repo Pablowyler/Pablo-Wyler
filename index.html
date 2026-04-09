@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarketLab</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            height: 90vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .overlay {
+            background: rgba(0,0,0,0.65);
+            padding: 50px;
+            border-radius: 12px;
+        }
+
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .icon-box {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .icon-box i {
+            font-size: 40px;
+            color: #0d6efd;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold">MarketLab</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Servicios</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Nosotros</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="overlay">
+        <h1 class="fw-bold">Marketing Digital que Vende</h1>
+        <p>Impulsa tu negocio con estrategias profesionales</p>
+        <button class="btn btn-primary btn-lg mt-3">Comenzar</button>
+    </div>
+</div>
+
+<!-- SERVICIOS -->
+<div class="container my-5">
+    <h2 class="text-center mb-4">Nuestros Servicios</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=800&q=80">
+                <div class="card-body">
+                    <h5>Redes Sociales</h5>
+                    <p>Gestión profesional de contenido y crecimiento orgánico.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=800&q=80">
+                <div class="card-body">
+                    <h5>Publicidad Digital</h5>
+                    <p>Campañas en Meta Ads y Google Ads con resultados reales.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80">
+                <div class="card-body">
+                    <h5>Branding</h5>
+                    <p>Diseño de marca para posicionarte en el mercado.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- BENEFICIOS -->
+<div class="container my-5">
+    <h2 class="text-center mb-4">¿Por qué elegirnos?</h2>
+
+    <div class="row text-center">
+
+        <div class="col-md-4 icon-box">
+            <h4>Resultados</h4>
+            <p>Estrategias enfocadas en crecimiento real.</p>
+        </div>
+
+        <div class="col-md-4 icon-box">
+            <h4>Creatividad</h4>
+            <p>Contenido atractivo que conecta con tu audiencia.</p>
+        </div>
+
+        <div class="col-md-4 icon-box">
+            <h4>Experiencia</h4>
+            <p>Conocimiento en tendencias digitales actuales.</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- CARRUSEL -->
+<div id="carouselExample" class="carousel slide container mb-5">
+    <div class="carousel-inner rounded shadow">
+
+        <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=1200&q=80" class="d-block w-100">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- TESTIMONIOS -->
+<div class="container my-5">
+    <h2 class="text-center mb-4">Testimonios</h2>
+
+    <div class="row text-center">
+        <div class="col-md-4">
+            <p>"Excelente servicio, mi negocio creció muchísimo."</p>
+            <strong>- Cliente 1</strong>
+        </div>
+
+        <div class="col-md-4">
+            <p>"Muy profesionales y creativos."</p>
+            <strong>- Cliente 2</strong>
+        </div>
+
+        <div class="col-md-4">
+            <p>"Resultados rápidos y efectivos."</p>
+            <strong>- Cliente 3</strong>
+        </div>
+    </div>
+</div>
+
+<!-- CONTACTO -->
+<div class="bg-primary text-white text-center p-5">
+    <h2>¿Listo para empezar?</h2>
+    <p>Contáctanos hoy mismo</p>
+    <button class="btn btn-light">Enviar mensaje</button>
+</div>
+
+<!-- FOOTER -->
+<footer class="text-center">
+    <p>EBC | Fundamentos de la Nube | 2026</p>
+    <p>© Pablo Wyler</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
